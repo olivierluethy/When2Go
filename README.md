@@ -1,6 +1,6 @@
 # When2Go
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Python%203.10%2B-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-18-149eca?logo=react)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
@@ -154,8 +154,8 @@ When2Go/
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
-software, including commercially, as long as the copyright notice and license are included.
+Released under the [GNU General Public License v3.0](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
+software, including commercially, as long as any version you distribute is also licensed under the GPLv3 and comes with its source code.
 
 ## Author
 
